@@ -24,5 +24,5 @@ My North Star: by June 2027, I work as an AI engineer building AI automations at
 | Part | Result |
 |---|---|
 | Part 1, rounds | 54% → 87% → 65% |
-| Part 2, check | 60% before and after the fix (the maximum under my "pick at most 3" rule) |
+| Part 2, check | 60% before and after the fix 78%  (the maximum under my "pick at most 3" rule) |
 | Part 3, digest | 1 of 3 picks actually used; the harness caught one pick with a wrong number and a changed quote |
